@@ -1,6 +1,6 @@
 ---
 name: grilling
-description: Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.
+description: Questiona o usuário sem dó sobre um plano, decisão ou ideia, para testar o raciocínio a fundo. Use quando o usuário quiser validar ou estressar o próprio pensamento, ou pedir para "grelhar", "interrogar", "sabatinar" ou "questionar" uma ideia.
 ---
 
 Interview the user relentlessly until you reach a shared understanding. Map this as a **design tree**: every decision branches into the decisions that hang off it.

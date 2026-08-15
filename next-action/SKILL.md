@@ -1,6 +1,6 @@
 ---
 name: next-action
-description: Extrai a próxima ação atômica de um objetivo travado ou vago. Use quando o usuário estiver empacado, procrastinando, ou pedir ajuda para avançar algo grande demais para agir agora.
+description: Encontra a menor ação concreta que você pode fazer agora quando um objetivo está grande, vago ou travado. Use quando o usuário estiver empacado, procrastinando, ou sem saber por onde começar.
 argument-hint: "Qual objetivo está travado?"
 disable-model-invocation: true
 ---

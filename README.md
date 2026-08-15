@@ -34,7 +34,7 @@ A `next-action` **não duplica lógica** — ela chama as outras três skills po
 
 1. Clone este repositório dentro da pasta de skills do seu ambiente (ex: `.claude/skills/` ou o diretório configurado para skills do usuário).
 2. Certifique-se de que as quatro pastas (`next-action`, `grilling`, `to-questionnaire`, `handoff`) estão presentes — a skill principal depende das outras três.
-3. Como as quatro têm `disable-model-invocation: true` (exceto `grilling`), você as chama explicitamente, ex: `/next-action lançar meu produto`.
+3. Como três delas têm `disable-model-invocation: true` (todas menos `grilling`), você as chama explicitamente, ex: `/next-action lançar meu produto`.
 
 ## Uso
 
